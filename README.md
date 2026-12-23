@@ -1,6 +1,7 @@
 # Crypto App
 
 A cryptocurrency dashboard built with React and live data from the CoinGecko API.
+**Live Demo:** https://crypto-app-vite.netlify.app/
 
 ## Features
 - Market table with coin price, 24-hour change and total volume
