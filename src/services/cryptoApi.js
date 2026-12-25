@@ -1,5 +1,5 @@
 const BASE_URL = "https://api.coingecko.com/api/v3/";
-const key = "CG-JdkEKVciWpxtDK5ADdTzxwD1";
+const key = import.meta.env.VITE_COINGECKO_API_KEY;
 
 const getApi = (page, currency) => {
   return `${BASE_URL}coins/markets?vs_currency=${currency}&order=market_cap_desc&per_page=10&page=${page}&x_cg_demo_api_key=${key}`;
